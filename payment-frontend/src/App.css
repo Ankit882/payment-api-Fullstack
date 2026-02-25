@@ -1,0 +1,250 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0a0a0a;
+  color: white;
+  font-family: 'Arial', sans-serif;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  padding: 40px 0;
+  border-bottom: 2px solid #cc0000;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  color: #cc0000;
+  margin-bottom: 10px;
+}
+
+.header p {
+  color: #888;
+  font-size: 1rem;
+}
+
+/* Balance Cards */
+.balance-container {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.check-btn {
+  background-color: transparent;
+  border: 2px solid #cc0000;
+  color: #cc0000;
+  padding: 10px 30px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-bottom: 20px;
+  transition: all 0.3s;
+}
+
+.check-btn:hover {
+  background-color: #cc0000;
+  color: white;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 20px 40px;
+  min-width: 200px;
+}
+
+.card h3 {
+  color: #cc0000;
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.card p {
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+/* Payment Form */
+.form-container {
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 15px;
+  padding: 40px;
+  margin-bottom: 30px;
+}
+
+.form-container h2 {
+  color: #cc0000;
+  margin-bottom: 30px;
+  font-size: 1.5rem;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  color: #888;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px 15px;
+  background-color: #0a0a0a;
+  border: 1px solid #333;
+  border-radius: 8px;
+  color: white;
+  font-size: 1rem;
+  transition: border 0.3s;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #cc0000;
+}
+
+/* Pay Button */
+.pay-btn {
+  width: 100%;
+  padding: 15px;
+  background-color: #cc0000;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s;
+}
+
+.pay-btn:hover {
+  background-color: #ff0000;
+}
+
+.pay-btn:disabled {
+  background-color: #555;
+  cursor: not-allowed;
+}
+
+/* Result */
+.result {
+  border-radius: 15px;
+  padding: 30px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.result h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.result p {
+  margin-bottom: 8px;
+  color: #ccc;
+}
+
+.success {
+  background-color: #0a2a0a;
+  border: 2px solid #00aa00;
+}
+
+.success h2 {
+  color: #00aa00;
+}
+
+.failed {
+  background-color: #2a0a0a;
+  border: 2px solid #cc0000;
+}
+
+.failed h2 {
+  color: #cc0000;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .header h1 {
+    font-size: 1.5rem;
+  }
+
+  .form-container {
+    padding: 20px;
+  }
+
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Transaction History */
+.history {
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 15px;
+  padding: 30px;
+  margin-bottom: 30px;
+}
+
+.history h2 {
+  color: #cc0000;
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background-color: #cc0000;
+  color: white;
+  padding: 12px;
+  text-align: left;
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #333;
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+tr:hover {
+  background-color: #222;
+}
+
+.settled {
+  color: #00aa00;
+  font-weight: bold;
+}
+
+.failed {
+  color: #cc0000;
+  font-weight: bold;
+}
